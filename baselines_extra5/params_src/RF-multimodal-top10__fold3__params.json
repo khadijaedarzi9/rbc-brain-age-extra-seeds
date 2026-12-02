@@ -1,0 +1,1 @@
+{"config": "RF-multimodal-top10", "fold": 3, "best_params": {"top_pct": 0.1, "n_estimators": 442, "max_depth": 19, "min_samples_leaf": 3, "max_features": 0.3}, "best_value": 2.0017661080330487, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

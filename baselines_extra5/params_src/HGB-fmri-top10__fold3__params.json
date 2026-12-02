@@ -1,0 +1,1 @@
+{"config": "HGB-fmri-top10", "fold": 3, "best_params": {"top_pct": 0.3, "learning_rate": 0.10043224403813258, "max_iter": 215, "max_depth": 4, "l2_regularization": 0.010287488411059306, "min_samples_leaf": 44}, "best_value": 2.246949370116927, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

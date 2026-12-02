@@ -1,0 +1,1 @@
+{"config": "SVR-smri", "fold": 4, "best_params": {"C": 40.26048682379444, "epsilon": 0.0010951187369037084, "gamma": "scale"}, "best_value": 4.6901247336455185, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

@@ -1,0 +1,1 @@
+{"config": "HGB-smri", "fold": 4, "best_params": {"learning_rate": 0.03144286389534637, "max_iter": 389, "max_depth": 12, "l2_regularization": 0.0005844183958035051, "min_samples_leaf": 25}, "best_value": 4.141707262467788, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

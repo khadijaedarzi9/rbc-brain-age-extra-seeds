@@ -1,0 +1,1 @@
+{"config": "HGB-multimodal-top10", "fold": 2, "best_params": {"top_pct": 0.3, "learning_rate": 0.03691154746367547, "max_iter": 459, "max_depth": 6, "l2_regularization": 0.024412999531339227, "min_samples_leaf": 45}, "best_value": 3.9636048492257294, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

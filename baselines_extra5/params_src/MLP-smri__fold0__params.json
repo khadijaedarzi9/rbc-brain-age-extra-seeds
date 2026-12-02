@@ -1,0 +1,1 @@
+{"config": "MLP-smri", "fold": 0, "best_params": {"hidden": 256, "n_layers": 4, "dropout": 0.07689427360274276, "lr": 0.004507207180895265, "weight_decay": 5.800331184478888e-06}, "best_value": 2.5543316482403955, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

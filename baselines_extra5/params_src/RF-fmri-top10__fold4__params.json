@@ -1,0 +1,1 @@
+{"config": "RF-fmri-top10", "fold": 4, "best_params": {"top_pct": 0.1, "n_estimators": 448, "max_depth": 25, "min_samples_leaf": 7, "max_features": 0.5}, "best_value": 11.911535442992044, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

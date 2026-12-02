@@ -1,0 +1,1 @@
+{"config": "MLP-multimodal-full", "fold": 4, "best_params": {"hidden": 256, "n_layers": 4, "dropout": 0.09766225142231848, "lr": 0.0008515084706911864, "weight_decay": 0.00016409428053538034}, "best_value": 4.114083528518677, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

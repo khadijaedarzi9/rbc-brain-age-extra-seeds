@@ -1,0 +1,1 @@
+{"config": "MLP-fmri-full", "fold": 2, "best_params": {"hidden": 64, "n_layers": 2, "dropout": 0.13113271417781117, "lr": 0.00046849430265711087, "weight_decay": 3.661937667047168e-05}, "best_value": 4.328528443029372, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

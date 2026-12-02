@@ -1,0 +1,1 @@
+{"config": "SVR-multimodal-full", "fold": 2, "best_params": {"C": 66.41291756001372, "epsilon": 0.0010065936678366675}, "best_value": 5.026445573057953, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

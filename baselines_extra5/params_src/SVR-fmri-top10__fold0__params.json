@@ -1,0 +1,1 @@
+{"config": "SVR-fmri-top10", "fold": 0, "best_params": {"top_pct": 0.3, "C": 19.382107273970746, "epsilon": 0.00219672859782861, "gamma": "scale"}, "best_value": 6.354775846326654, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}

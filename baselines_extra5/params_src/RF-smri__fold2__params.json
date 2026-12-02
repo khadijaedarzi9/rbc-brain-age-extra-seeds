@@ -1,0 +1,1 @@
+{"config": "RF-smri", "fold": 2, "best_params": {"n_estimators": 458, "max_depth": 22, "min_samples_leaf": 5, "max_features": 0.3}, "best_value": 4.7381828313690395, "smoke": 0, "optuna_trials": 30, "max_epochs": 200}
